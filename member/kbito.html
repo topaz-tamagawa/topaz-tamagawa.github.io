@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
+    <title>My Profile</title>
+    <style>
+        /* 少しだけオリジナルの調整 */
+        body {
+            padding: 2rem 0;
+        }
+        .profile-header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+        }
+    </style>
+</head>
+<body>
+
+    <main class="container">
+
+        <header class="profile-header">
+            <h1>Kouki Bito</h1>
+            <p>Software Science Student</p>
+        </header>
+
+        <article>
+            <h2>About Me</h2>
+            <p>
+                パソコンやマイコンを触るのが好きです。
+                現在はEdge AIやRust、アルゴリズムの学習に励んでいます。
+            </p>
+        </article>
+
+        <section>
+            <h2>Skills & Interests</h2>
+            <div class="skills-grid">
+                <article>
+                    <h3>Python</h3>
+                    <p>データ分析やAI関連、自動化スクリプトの作成など。</p>
+                </article>
+                <article>
+                    <h3>C / C++</h3>
+                    <p>低レイヤーの理解や、競技プログラミング、アルゴリズムの実装。</p>
+                </article>
+                <article>
+                    <h3>Rust</h3>
+                    <p>安全で高速なシステムプログラミング言語として現在学習中。</p>
+                </article>
+            </div>
+        </section>
+
+        <footer>
+            <small>Built with <a href="https://picocss.com" target="_blank" rel="noopener">Pico CSS</a></small>
+        </footer>
+
+    </main>
+
+</body>
+</html>
