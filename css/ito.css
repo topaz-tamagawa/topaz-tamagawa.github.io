@@ -1,0 +1,9 @@
+img{
+  width: 250px;
+  height: 250px;
+  object-fit: cover;
+}
+
+.circle img{
+    border-radius: 50%
+}
